@@ -1,0 +1,4 @@
+# Pi agent state — ignore everything (session backups stay untracked; opt-in via manual removal)
+.pi/
+node_modules/
+.DS_Store

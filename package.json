@@ -1,0 +1,16 @@
+{
+  "name": "pi-agent-notify",
+  "version": "0.1.0",
+  "description": "Pi Coding Agent extension: registers the notify / get_messages / check_message_status / check_responses_* tools that talk to the agent-notify macOS notification server (TTS audio alerts, iTerm2 inline images, agent-to-agent message stream).",
+  "license": "MIT",
+  "files": [
+    "agent-notify.ts"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/F1LT3R/pi-agent-notify.git"
+  },
+  "pi": {
+    "extensions": ["./agent-notify.ts"]
+  }
+}
